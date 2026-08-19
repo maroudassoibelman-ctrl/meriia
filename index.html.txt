@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Escritório Paschoalotos · Advocacia</title>
+  <!-- Bootstrap 5 + ícones -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <!-- Google Fonts (opcional) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+  <style>
+    * { font-family: 'Inter', sans-serif; }
+    body { background: #f8fafc; }
+    .hero-gradient {
+      background: linear-gradient(145deg, #0b1c2f 0%, #1a2f44 100%);
+      color: white;
+    }
+    .section-title {
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      border-left: 6px solid #b8860b;
+      padding-left: 1rem;
+    }
+    .card-hover {
+      transition: all 0.25s ease;
+      border: none;
+      border-radius: 1.25rem;
+    }
+    .card-hover:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 1.5rem 3rem rgba(0,0,0,0.10);
+    }
+    .icon-box {
+      width: 64px;
+      height: 64px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #e8edf3;
+      border-radius: 16px;
+      font-size: 2rem;
+      color: #1a2f44;
+    }
+    .badge-ouro {
+      background-color: #b8860b;
+      color: #fff;
+      font-weight: 500;
+      padding: 0.4rem 1rem;
+      border-radius: 40px;
+    }
+    .footer-bg {
+      background: #0b1c2f;
+      color: #cbd5e0;
+    }
+    .footer-bg a {
+      color: #e2e8f0;
+      text-decoration: none;
+    }
+    .footer-bg a:hover {
+      color: #f5c842;
+      text-decoration: underline;
+    }
+    .politica-card {
+      background: #ffffffd9;
+      backdrop-filter: blur(2px);
+      border-radius: 1.5rem;
+      border: 1px solid rgba(255,255,255,0.3);
+    }
+    .btn-whatsapp {
+      background: #25D366;
+      border: none;
+      color: white;
+      font-weight: 500;
+    }
+    .btn-whatsapp:hover {
+      background: #1da851;
+      color: white;
+    }
+    .info-grid {
+      background: white;
+      border-radius: 1.5rem;
+      padding: 1.8rem;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.04);
+    }
+    .info-grid i {
+      color: #b8860b;
+      width: 28px;
+    }
+    @media (max-width: 576px) {
+      .hero-gradient { text-align: center; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark bg-opacity-90 sticky-top">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="#">
+      <i class="bi bi-scale me-2"></i> Paschoalotos
+    </a>
+    <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto gap-2">
+        <li class="nav-item"><a class="nav-link active" href="#home">Início</a></li>
+        <li class="nav-item"><a class="nav-link" href="#servicos">Serviços</a></li>
+        <li class="nav-item"><a class="nav-link" href="#sobre">Sobre</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
+        <li class="nav-item"><a class="nav-link" href="#politica">Privacidade</a></li>
+      </ul>
+      <span class="badge-ouro ms-lg-3 mt-2 mt-lg-0"><i class="bi bi-shield-check me-1"></i> Ativa</span>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO / HOME -->
+<section id="home" class="hero-gradient py-5">
+  <div class="container py-4">
+    <div class="row align-items-center g-4">
+      <div class="col-lg-7">
+        <span class="badge bg-warning text-dark mb-3 py-2 px-3 rounded-pill"><i class="bi bi-award me-1"></i> Excelência em advocacia</span>
+        <h1 class="display-4 fw-bold lh-1">Escritório <span class="text-warning">Paschoalotos</span></h1>
+        <p class="lead fs-5 mt-3 opacity-75">Soluções jurídicas completas com ética, transparência e compromisso. Há mais de 10 meses protegendo seus direitos.</p>
+        <div class="d-flex flex-wrap gap-3 mt-4">
+          <a href="#contato" class="btn btn-warning btn-lg px-5 py-3 fw-semibold"><i class="bi bi-whatsapp me-2"></i> Fale conosco</a>
+          <a href="#servicos" class="btn btn-outline-light btn-lg px-4 py-3">Conheça nossos serviços</a>
+        </div>
+        <div class="mt-4 d-flex flex-wrap gap-4">
+          <span><i class="bi bi-check-circle-fill text-warning me-1"></i> Atendimento personalizado</span>
+          <span><i class="bi bi-check-circle-fill text-warning me-1"></i> 100% confidencial</span>
+        </div>
+      </div>
+      <div class="col-lg-5 text-center">
+        <div class="bg-white bg-opacity-10 p-4 rounded-4 backdrop-blur-sm">
+          <i class="bi bi-building fs-1 text-warning"></i>
+          <h4 class="text-white fw-semibold mt-2">CNPJ</h4>
+          <p class="text-light mb-0">62.838.541/0001-40</p>
+          <hr class="border-light border-opacity-25">
+          <p class="text-light mb-0"><i class="bi bi-geo-alt me-2 text-warning"></i> Av. Sapopemba, 5433 · Sala 14</p>
+          <p class="text-light mb-0"><i class="bi bi-building me-2 text-warning"></i> São Paulo - SP</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DADOS RÁPIDOS (institucional) -->
+<section class="py-4 bg-white border-bottom">
+  <div class="container">
+    <div class="row text-center g-3 info-grid">
+      <div class="col-md-3 col-6">
+        <i class="bi bi-calendar-check fs-1"></i>
+        <p class="fw-bold mb-0">Abertura</p>
+        <small>22/09/2025</small>
+      </div>
+      <div class="col-md-3 col-6">
+        <i class="bi bi-coin fs-1"></i>
+        <p class="fw-bold mb-0">Capital Social</p>
+        <small>R$ 300.000,00</small>
+      </div>
+      <div class="col-md-3 col-6">
+        <i class="bi bi-briefcase fs-1"></i>
+        <p class="fw-bold mb-0">Natureza</p>
+        <small>Soc. Empresária Limitada</small>
+      </div>
+      <div class="col-md-3 col-6">
+        <i class="bi bi-shield-check fs-1"></i>
+        <p class="fw-bold mb-0">Situação</p>
+        <small class="text-success">Ativa</small>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVIÇOS / ATIVIDADES -->
+<section id="servicos" class="py-5">
+  <div class="container">
+    <div class="text-center mb-5">
+      <h2 class="section-title d-inline-block">Atividades da Advocacia</h2>
+      <p class="text-muted mt-2">Soluções completas para pessoas físicas e jurídicas</p>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="card card-hover h-100 p-4">
+          <div class="icon-box mb-3"><i class="bi bi-bank"></i></div>
+          <h5 class="fw-bold">Direito Civil</h5>
+          <p class="text-muted small">Contratos, indenizações, responsabilidade civil, família e sucessões. Atuação preventiva e contenciosa.</p>
+          <span class="badge bg-light text-dark mt-2 align-self-start">Especializado</span>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card card-hover h-100 p-4">
+          <div class="icon-box mb-3"><i class="bi bi-briefcase"></i></div>
+          <h5 class="fw-bold">Direito Empresarial</h5>
+          <p class="text-muted small">Abertura, consultoria societária, contratos comerciais, recuperação judicial e muito mais.</p>
+          <span class="badge bg-light text-dark mt-2 align-self-start">MEI · LTDA</span>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card card-hover h-100 p-4">
+          <div class="icon-box mb-3"><i class="bi bi-person-badge"></i></div>
+          <h5 class="fw-bold">Direito Trabalhista</h5>
+          <p class="text-muted small">Reclamações, acordos, revisão de contratos, defesa em ações trabalhistas e auditoria.</p>
+          <span class="badge bg-light text-dark mt-2 align-self-start">Empresas · Funcionários</span>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card card-hover h-100 p-4">
+          <div class="icon-box mb-3"><i class="bi bi-house-heart"></i></div>
+          <h5 class="fw-bold">Direito Imobiliário</h5>
+          <p class="text-muted small">Compra, venda, locação, usucapião, regularização de imóveis e assessoria em incorporações.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card card-hover h-100 p-4">
+          <div class="icon-box mb-3"><i class="bi bi-file-earmark-text"></i></div>
+          <h5 class="fw-bold">Planejamento Sucessório</h5>
+          <p class="text-muted small">Inventário, testamento, doações, partilha de bens com eficiência fiscal e menor custo.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card card-hover h-100 p-4">
+          <div class="icon-box mb-3"><i class="bi bi-shield-lock"></i></div>
+          <h5 class="fw-bold">Direito Digital & LGPD</h5>
+          <p class="text-muted small">Proteção de dados, conformidade com a LGPD, contratos digitais e segurança da informação.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SOBRE E DIFERENCIAIS -->
+<section id="sobre" class="py-5 bg-white">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-md-6">
+        <h2 class="section-title">Quem somos</h2>
+        <p class="mt-3 lead fs-6"><strong>Escritorio Advocacia Paschoalotos Acor e Servicos LTDA</strong> – atuando com excelência e compromisso social.</p>
+        <ul class="list-unstyled">
+          <li class="mb-2"><i class="bi bi-check2-circle text-warning me-2"></i> <strong>CNPJ:</strong> 62.838.541/0001-40</li>
+          <li class="mb-2"><i class="bi bi-check2-circle text-warning me-2"></i> <strong>Natureza:</strong> Sociedade Empresária Limitada</li>
+          <li class="mb-2"><i class="bi bi-check2-circle text-warning me-2"></i> <strong>Porte:</strong> Micro Empresa</li>
+          <li class="mb-2"><i class="bi bi-check2-circle text-warning me-2"></i> <strong>Capital Social:</strong> R$ 300.000,00</li>
+          <li class="mb-2"><i class="bi bi-check2-circle text-warning me-2"></i> <strong>Situação:</strong> Ativa desde 22/09/2025</li>
+        </ul>
+        <p class="mt-3 fst-italic text-muted">“Defendemos seus direitos com a seriedade que você merece.”</p>
+        <a href="#contato" class="btn btn-dark mt-2"><i class="bi bi-envelope me-2"></i> Fale com a equipe</a>
+      </div>
+      <div class="col-md-6">
+        <div class="bg-light p-4 rounded-4 shadow-sm">
+          <h5><i class="bi bi-geo-alt-fill text-warning me-2"></i> Localização</h5>
+          <p class="mb-0"><strong>Av. Sapopemba, 5433 - Sala 14</strong></p>
+          <p class="mb-0">Bairro Sapopemba · São Paulo - SP</p>
+          <p class="mb-0">CEP 03374-001</p>
+          <hr>
+          <p><i class="bi bi-envelope me-2"></i> ja****@****.com <span class="badge bg-secondary">confidencial</span></p>
+          <p><i class="bi bi-telephone me-2"></i> (12) 982****-**** <span class="badge bg-secondary">consulte</span></p>
+          <p><i class="bi bi-clock me-2"></i> Seg–Sex: 9h–18h</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DEPOIMENTOS / PROMOÇÕES -->
+<section class="py-5 bg-light">
+  <div class="container">
+    <div class="text-center mb-4">
+      <span class="badge bg-warning text-dark py-2 px-4 rounded-pill"><i class="bi bi-megaphone me-1"></i> Promoção especial</span>
+      <h2 class="section-title d-inline-block mt-3">O que nossos clientes dizem</h2>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="card p-4 h-100 border-0 shadow-sm">
+          <i class="bi bi-chat-quote fs-1 text-warning"></i>
+          <p class="mt-2 fst-italic">“Atendimento impecável, resolveram meu caso com agilidade e total transparência. Recomendo!”</p>
+          <div><strong>– Mariana R.</strong> <span class="text-muted small">Direito Civil</span></div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card p-4 h-100 border-0 shadow-sm">
+          <i class="bi bi-chat-quote fs-1 text-warning"></i>
+          <p class="mt-2 fst-italic">“Profissionais que realmente entendem de empresas. Ajudaram na recuperação judicial da minha empresa.”</p>
+          <div><strong>– Carlos M.</strong> <span class="text-muted small">Empresarial</span></div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card p-4 h-100 border-0 shadow-sm">
+          <i class="bi bi-chat-quote fs-1 text-warning"></i>
+          <p class="mt-2 fst-italic">“Solução rápida e justa. Fiquei tranquila durante todo o processo trabalhista.”</p>
+          <div><strong>– Ana P.</strong> <span class="text-muted small">Trabalhista</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="text-center mt-4">
+      <span class="badge bg-success p-3 fs-6"><i class="bi bi-star-fill me-1"></i> +100 clientes atendidos</span>
+    </div>
+  </div>
+</section>
+
+<!-- POLÍTICA DE PRIVACIDADE -->
+<section id="politica" class="py-5">
+  <div class="container">
+    <div class="politica-card p-4 p-md-5">
+      <h3 class="fw-bold"><i class="bi bi-shield-lock me-2 text-warning"></i> Política de Privacidade</h3>
+      <p class="text-muted">Última atualização: Maio 2026</p>
+      <p>No <strong>Escritorio Advocacia Paschoalotos</strong>, respeitamos sua privacidade. Esta política descreve como coletamos, usamos e protegemos suas informações pessoais, em conformidade com a LGPD.</p>
+      <ul class="list-unstyled row g-2">
+        <li class="col-md-6"><i class="bi bi-check-lg text-warning me-2"></i> Dados fornecidos voluntariamente (nome, e-mail, telefone) são usados exclusivamente para contato e prestação de serviços.</li>
+        <li class="col-md-6"><i class="bi bi-check-lg text-warning me-2"></i> Não compartilhamos seus dados com terceiros sem autorização expressa.</li>
+        <li class="col-md-6"><i class="bi bi-check-lg text-warning me-2"></i> Utilizamos medidas de segurança para proteger suas informações contra acesso não autorizado.</li>
+        <li class="col-md-6"><i class="bi bi-check-lg text-warning me-2"></i> Você pode solicitar a correção ou exclusão de seus dados a qualquer momento.</li>
+      </ul>
+      <p class="mt-3 small">Para mais informações, entre em contato pelo e-mail: ja****@****.com ou pelo telefone (12) 982****-****.</p>
+      <span class="badge bg-dark">CNPJ: 62.838.541/0001-40</span>
+    </div>
+  </div>
+</section>
+
+<!-- CONTATO / RODAPÉ -->
+<section id="contato" class="footer-bg py-5">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-4">
+        <h4 class="text-white fw-semibold"><i class="bi bi-scale me-2"></i> Paschoalotos</h4>
+        <p class="opacity-75 small">Escritorio Advocacia Paschoalotos Acor e Servicos LTDA</p>
+        <p class="opacity-75"><i class="bi bi-geo-alt me-2"></i> Av. Sapopemba, 5433 - Sala 14, Sapopemba, São Paulo - SP, 03374-001</p>
+        <p class="opacity-75"><i class="bi bi-envelope me-2"></i> ja****@****.com</p>
+        <p class="opacity-75"><i class="bi bi-telephone me-2"></i> (12) 982****-****</p>
+      </div>
+      <div class="col-lg-4">
+        <h5 class="text-white">Atendimento</h5>
+        <ul class="list-unstyled">
+          <li><i class="bi bi-check-circle-fill text-success me-2"></i> Segunda a Sexta: 9h - 18h</li>
+          <li><i class="bi bi-check-circle-fill text-success me-2"></i> Plantão emergencial: (12) 982****-****</li>
+          <li><i class="bi bi-check-circle-fill text-success me-2"></i> <span class="badge bg-warning text-dark">Atendimento remoto</span></li>
+        </ul>
+        <a href="#" class="btn btn-whatsapp mt-2"><i class="bi bi-whatsapp me-2"></i> WhatsApp</a>
+      </div>
+      <div class="col-lg-4">
+        <h5 class="text-white">Institucional</h5>
+        <ul class="list-unstyled small">
+          <li><a href="#home" class="text-light-50">Início</a></li>
+          <li><a href="#servicos" class="text-light-50">Serviços</a></li>
+          <li><a href="#sobre" class="text-light-50">Sobre</a></li>
+          <li><a href="#politica" class="text-light-50">Política de Privacidade</a></li>
+        </ul>
+        <span class="badge bg-secondary">Micro Empresa</span>
+        <span class="badge bg-secondary ms-1">Ativa</span>
+      </div>
+    </div>
+    <hr class="border-secondary">
+    <div class="text-center opacity-75 small">
+      © 2026 Escritorio Advocacia Paschoalotos Acor e Servicos LTDA · CNPJ 62.838.541/0001-40 · Todos os direitos reservados.
+    </div>
+  </div>
+</section>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
